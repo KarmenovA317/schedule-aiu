@@ -169,9 +169,10 @@ for pi, page in enumerate(pdf.pages, start=1):
                 notes.append(f"{d}: DEU вне столбцов A/2, B1/B2: «{t}»"); continue
             spanned = [g for g, (gx0, gx1) in cols.items() if ovl(c["x0"], c["x1"], gx0, gx1) >= 0.5 * (gx1 - gx0)]
             named = named_groups(t)
-            groups = set(spanned) | named
+            # groups named in the text win: long text can overflow into a neighbour's empty column
+            groups = named or set(spanned)
             if named and set(spanned) - named:
-                notes.append(f"{d} {SLOTS[hit[0]][0]}: «{t}» стоит в столбцах {spanned}, а в тексте {sorted(named)} → беру объединение")
+                notes.append(f"{d} {SLOTS[hit[0]][0]}: «{t}» заходит в столбцы {sorted(set(spanned) - named)}, а в тексте {sorted(named)} → беру группы из текста")
             if named - set(spanned):
                 notes.append(f"{d} {SLOTS[hit[0]][0]}: «{t}» добавлено группам {sorted(named - set(spanned))} по тексту (ячейка вне их столбцов)")
             if len(hit) > 1:

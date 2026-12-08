@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Anhalt First Year Schedule",
-  "version": 8,
-  "updatedAt": "2026-12-04T17:55:25Z",
-  "source": "1 курс Расписание обновленное.pdf",
+  "version": 9,
+  "updatedAt": "2026-12-08T06:57:58Z",
+  "source": "Расписание_1_курс_с_измененными_аудиториями.pdf",
   "timezone": "Asia/Almaty"
  },
  "groups": [
@@ -3087,7 +3087,7 @@
    "raw": "DEU Лукас D205"
   },
   {
-   "id": "l0188",
+   "id": "l0157",
    "date": "2026-12-09",
    "slot": 1,
    "groups": [
@@ -3095,11 +3095,11 @@
    ],
    "subject": "EE",
    "type": "lab",
-   "labGroup": "p2",
+   "labGroup": "p1",
    "level": null,
    "teacher": null,
    "room": "Б316",
-   "raw": "EE лаб п2 Б316"
+   "raw": "EE лаб п1 Б316"
   },
   {
    "id": "l0189",
@@ -3288,7 +3288,7 @@
    "raw": "EE практика Д202"
   },
   {
-   "id": "l0201",
+   "id": "l0158",
    "date": "2026-12-10",
    "slot": 1,
    "groups": [
@@ -3300,8 +3300,8 @@
    "labGroup": null,
    "level": "B1/B2",
    "teacher": null,
-   "room": "Д202",
-   "raw": "KAZ B1/B2 EIT26-1,2 Д202"
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
   },
   {
    "id": "l0202",
@@ -3428,7 +3428,7 @@
    "raw": "EE лекция Д305"
   },
   {
-   "id": "l0210",
+   "id": "l0159",
    "date": "2026-12-10",
    "slot": 4,
    "groups": [
@@ -3439,8 +3439,8 @@
    "labGroup": null,
    "level": "B1/B2",
    "teacher": null,
-   "room": "Д305",
-   "raw": "KAZ B1/B2 BMT26-1 Д305"
+   "room": "Д202",
+   "raw": "KAZ B1/B2 BMT26-1 Д202"
   },
   {
    "id": "l0211",
@@ -3489,7 +3489,7 @@
    "raw": "EE лекция Д305"
   },
   {
-   "id": "l0214",
+   "id": "l0170",
    "date": "2026-12-10",
    "slot": 5,
    "groups": [
@@ -3500,8 +3500,8 @@
    "labGroup": null,
    "level": null,
    "teacher": "Ансар",
-   "room": "Д305",
-   "raw": "STEM Ансар Д305"
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
   },
   {
    "id": "l0215",
@@ -3569,7 +3569,7 @@
    "raw": "EE лекция Д305"
   },
   {
-   "id": "l0220",
+   "id": "l0187",
    "date": "2026-12-11",
    "slot": 2,
    "groups": [
@@ -3577,11 +3577,11 @@
    ],
    "subject": "EE",
    "type": "lab",
-   "labGroup": "p1",
+   "labGroup": "p2",
    "level": null,
    "teacher": null,
    "room": "Б316",
-   "raw": "EE лаб п1 Б316"
+   "raw": "EE лаб п2 Б316"
   },
   {
    "id": "l0221",
@@ -4597,7 +4597,7 @@
    "raw": "KAZ B1/B2 BMT26-1 Д207"
   },
   {
-   "id": "l0284",
+   "id": "l0217",
    "date": "2026-12-18",
    "slot": 2,
    "groups": [
@@ -4608,8 +4608,8 @@
    "labGroup": null,
    "level": null,
    "teacher": "Жандос",
-   "room": "D401",
-   "raw": "STEM Жандос D401"
+   "room": "D202",
+   "raw": "STEM Жандос D202"
   },
   {
    "id": "l0285",
@@ -4934,7 +4934,7 @@
    "raw": "EE лекция Д305"
   },
   {
-   "id": "l0306",
+   "id": "l0231",
    "date": "2026-12-21",
    "slot": 2,
    "groups": [
@@ -4945,8 +4945,8 @@
    "labGroup": null,
    "level": null,
    "teacher": "Жандос",
-   "room": "D401",
-   "raw": "STEM Жандос D401"
+   "room": "D202",
+   "raw": "STEM Жандос D202"
   },
   {
    "id": "l0307",
@@ -5612,7 +5612,7 @@
    "raw": "STEM Жандос Д202"
   },
   {
-   "id": "l0351",
+   "id": "l0234",
    "date": "2026-12-24",
    "slot": 2,
    "groups": [
@@ -5623,8 +5623,8 @@
    "labGroup": null,
    "level": null,
    "teacher": "Ким Р.Е.",
-   "room": "D202",
-   "raw": "STEM Ким Р.Е. D202"
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
   },
   {
    "id": "l0352",
@@ -5869,7 +5869,7 @@
    "raw": "EE лаб п1 Б316"
   },
   {
-   "id": "l0368",
+   "id": "l0236",
    "date": "2026-12-25",
    "slot": 3,
    "groups": [
@@ -5880,8 +5880,8 @@
    "labGroup": null,
    "level": "B1/B2",
    "teacher": null,
-   "room": "Д202",
-   "raw": "KAZ B1/B2 BMT26-1 Д202"
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
   },
   {
    "id": "l0369",
