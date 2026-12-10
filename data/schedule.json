@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Anhalt First Year Schedule",
-  "version": 11,
-  "updatedAt": "2026-12-10T12:07:19Z",
+  "version": 12,
+  "updatedAt": "2026-12-10T12:10:20Z",
   "source": "Расписание_1_курс_с_измененными_аудиториями.pdf",
   "timezone": "Asia/Almaty"
  },
@@ -3766,8 +3766,8 @@
    "type": "language",
    "labGroup": null,
    "level": "B1/B2",
-   "teacher": "Ержигит",
-   "room": "D302",
+   "teacher": "Erjigit Khuttubaev",
+   "room": "D205",
    "raw": "DEU Ержигит D302"
   },
   {
