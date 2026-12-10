@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Anhalt First Year Schedule",
-  "version": 14,
-  "updatedAt": "2026-12-10T12:11:18Z",
+  "version": 15,
+  "updatedAt": "2026-12-10T12:13:31Z",
   "source": "Расписание_1_курс_с_измененными_аудиториями.pdf",
   "timezone": "Asia/Almaty"
  },
@@ -4010,8 +4010,8 @@
    "type": "language",
    "labGroup": null,
    "level": "B1/B2",
-   "teacher": "Лукас",
-   "room": "D205",
+   "teacher": "Lukas Grebenstein",
+   "room": "D203",
    "raw": "DEU Лукас D205"
   },
   {
