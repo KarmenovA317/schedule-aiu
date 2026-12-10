@@ -7,7 +7,7 @@ import { tr } from './i18n.js'
 //  To change it: run   printf 'NEW_PASSWORD' | shasum -a 256
 //  and paste the hex string below, then rebuild/deploy (npm run deploy).
 // ============================================================================
-export const ADMIN_PASSWORD_SHA256 = '3ee4b2ad1b8754a09e25f5c1af71d19cc49b2a7028ec086c35efc66d8a4d5933'
+export const ADMIN_PASSWORD_SHA256 = '224bbeef4b14804b8727edd191318d913d19d5ab77626c1f3310b1798d31d547'
 
 // GitHub repository that hosts the site. "Опубликовать для всех" writes the
 // schedule to both branches: gh-pages (live site) and main (source of truth).
