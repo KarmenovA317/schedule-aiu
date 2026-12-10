@@ -1,7 +1,7 @@
-# Anhalt First Year Schedule (PWA)
+# Schedule AIU (PWA)
 
 iOS-style расписание 1 курса — **EIT26-1, EIT26-2, EIT26-3, EIT26-4, BI26-1**, недели 13–17 (23.11 – 26.12.2026), источник — «Расписание_1_курс_с_измененными_аудиториями.pdf» от 08.12.2026 (нед. 15–17; нед. 13–14 сохранены из прошлой версии).
-React + Vite + Tailwind, работает офлайн. Сайт: https://karmenova317.github.io/eit26-4-schedule/
+React + Vite + Tailwind, работает офлайн. Сайт: https://karmenova317.github.io/schedule-aiu/ (ÑÑÐ°ÑÐ°Ñ ÑÑÑÐ»ÐºÐ° â¦/eit26-4-schedule/ Ð¿ÐµÑÐµÐ½Ð°Ð¿ÑÐ°Ð²Ð»ÑÐµÑ ÑÑÐ´Ð°)
 
 ## Команды
 

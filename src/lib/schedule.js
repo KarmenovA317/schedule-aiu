@@ -1,7 +1,7 @@
 import { addDays, toMin } from './time.js'
 import { getLang, tr } from './i18n.js'
 
-export const APP_TITLE = 'Anhalt First Year Schedule'
+export const APP_TITLE = 'Schedule AIU'
 export const GROUPS = ['EIT26-1', 'EIT26-2', 'EIT26-3', 'EIT26-4', 'BI26-1']
 export const DEFAULT_GROUP = 'EIT26-4'
 

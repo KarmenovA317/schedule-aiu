@@ -13,7 +13,7 @@ export const ADMIN_PASSWORD_SHA256 = '3ee4b2ad1b8754a09e25f5c1af71d19cc49b2a7028
 // schedule to both branches: gh-pages (live site) and main (source of truth).
 export const GITHUB = {
   owner: 'KarmenovA317',
-  repo: 'eit26-4-schedule',
+  repo: 'schedule-aiu',
   targets: [
     { branch: 'gh-pages', path: 'data/schedule.json' },
     { branch: 'main', path: 'public/data/schedule.json' },

@@ -252,7 +252,7 @@ for ds in sorted(days):
 
 KEYS = ("id", "date", "slot", "groups", "subject", "type", "labGroup", "level", "teacher", "room", "raw")
 data = {
-    "meta": {"title": "Anhalt First Year Schedule", "version": prev_version + 1,
+    "meta": {"title": "Schedule AIU", "version": prev_version + 1,
              "updatedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
              "source": PDF.split("/")[-1], "timezone": "Asia/Almaty"},
     "groups": GROUPS,

@@ -3,8 +3,9 @@
  *  - app shell & static assets: CACHE-FIRST → instant start, fully offline
  */
 const VERSION = '__VERSION__'
-const CACHE = `eit26-4-${VERSION}`
-const DATA_CACHE = 'eit26-4-data' // survives app updates
+const CACHE = `aiu-${VERSION}`
+// cache names were 'eit26-4-…' before the site moved from /eit26-4-schedule/ (same origin): activate deletes those too
+const DATA_CACHE = 'aiu-data' // survives app updates
 const PRECACHE = __PRECACHE__
 const DATA_KEY = new URL('./data/schedule.json', self.location).href
 
@@ -31,7 +32,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('eit26-4-') && k !== CACHE && k !== DATA_CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith('aiu-') || k.startsWith('eit26-4-')) && k !== CACHE && k !== DATA_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   )
 })
