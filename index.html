@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Schedule AIU" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="Schedule AIU — расписание 1 курса (EIT26-1…4, BI26-1)" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <title>Schedule AIU</title>
+    <script>
+      try {
+        if (JSON.parse(localStorage.getItem('eit264.lang')) === 'en') document.documentElement.lang = 'en'
+      } catch (e) {}
+      try {
+        if (JSON.parse(localStorage.getItem('eit264.theme')) === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name=theme-color]').content = '#F2F2F7'
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-Dq7nqUd3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-reDXKsyD.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

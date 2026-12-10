@@ -1,0 +1,6010 @@
+{
+ "meta": {
+  "title": "Anhalt First Year Schedule",
+  "version": 9,
+  "updatedAt": "2026-12-08T06:57:58Z",
+  "source": "Расписание_1_курс_с_измененными_аудиториями.pdf",
+  "timezone": "Asia/Almaty"
+ },
+ "groups": [
+  "EIT26-1",
+  "EIT26-2",
+  "EIT26-3",
+  "EIT26-4",
+  "BI26-1"
+ ],
+ "slots": [
+  {
+   "n": 1,
+   "start": "08:00",
+   "end": "09:30"
+  },
+  {
+   "n": 2,
+   "start": "10:00",
+   "end": "11:30"
+  },
+  {
+   "n": 3,
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "n": 4,
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "n": 5,
+   "start": "16:30",
+   "end": "18:00"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-11-23",
+   "week": 13
+  },
+  {
+   "date": "2026-11-24",
+   "week": 13
+  },
+  {
+   "date": "2026-11-25",
+   "week": 13
+  },
+  {
+   "date": "2026-11-26",
+   "week": 13
+  },
+  {
+   "date": "2026-11-27",
+   "week": 13
+  },
+  {
+   "date": "2026-11-28",
+   "week": 13
+  },
+  {
+   "date": "2026-11-30",
+   "week": 14
+  },
+  {
+   "date": "2026-12-01",
+   "week": 14
+  },
+  {
+   "date": "2026-12-02",
+   "week": 14
+  },
+  {
+   "date": "2026-12-03",
+   "week": 14
+  },
+  {
+   "date": "2026-12-04",
+   "week": 14
+  },
+  {
+   "date": "2026-12-05",
+   "week": 14
+  },
+  {
+   "date": "2026-12-07",
+   "week": 15
+  },
+  {
+   "date": "2026-12-08",
+   "week": 15
+  },
+  {
+   "date": "2026-12-09",
+   "week": 15
+  },
+  {
+   "date": "2026-12-10",
+   "week": 15
+  },
+  {
+   "date": "2026-12-11",
+   "week": 15
+  },
+  {
+   "date": "2026-12-12",
+   "week": 15
+  },
+  {
+   "date": "2026-12-14",
+   "week": 16
+  },
+  {
+   "date": "2026-12-15",
+   "week": 16
+  },
+  {
+   "date": "2026-12-16",
+   "week": 16,
+   "holiday": "День Независимости"
+  },
+  {
+   "date": "2026-12-17",
+   "week": 16
+  },
+  {
+   "date": "2026-12-18",
+   "week": 16
+  },
+  {
+   "date": "2026-12-19",
+   "week": 16
+  },
+  {
+   "date": "2026-12-21",
+   "week": 17
+  },
+  {
+   "date": "2026-12-22",
+   "week": 17
+  },
+  {
+   "date": "2026-12-23",
+   "week": 17
+  },
+  {
+   "date": "2026-12-24",
+   "week": 17
+  },
+  {
+   "date": "2026-12-25",
+   "week": 17
+  },
+  {
+   "date": "2026-12-26",
+   "week": 17
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l0001",
+   "date": "2026-11-23",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0002",
+   "date": "2026-11-23",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0003",
+   "date": "2026-11-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 305"
+  },
+  {
+   "id": "l0004",
+   "date": "2026-11-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0005",
+   "date": "2026-11-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D401",
+   "raw": "STEM Краузе Р. D401"
+  },
+  {
+   "id": "l0006",
+   "date": "2026-11-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "202",
+   "raw": "KAZ A2 EIT26-1,2 202"
+  },
+  {
+   "id": "l0007",
+   "date": "2026-11-23",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 Д401"
+  },
+  {
+   "id": "l0008",
+   "date": "2026-11-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0009",
+   "date": "2026-11-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D302",
+   "raw": "STEM Краузе Р. D302"
+  },
+  {
+   "id": "l0010",
+   "date": "2026-11-23",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д207",
+   "raw": "EE практика Д207"
+  },
+  {
+   "id": "l0011",
+   "date": "2026-11-23",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д401",
+   "raw": "HIS PR Д401"
+  },
+  {
+   "id": "l0012",
+   "date": "2026-11-23",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д305"
+  },
+  {
+   "id": "l0013",
+   "date": "2026-11-23",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Б.",
+   "room": "D202",
+   "raw": "STEM Краузе Б. D202"
+  },
+  {
+   "id": "l0014",
+   "date": "2026-11-23",
+   "slot": 5,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305 Д305"
+  },
+  {
+   "id": "l0015",
+   "date": "2026-11-24",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д202"
+  },
+  {
+   "id": "l0016",
+   "date": "2026-11-24",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305 Д305"
+  },
+  {
+   "id": "l0017",
+   "date": "2026-11-24",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0018",
+   "date": "2026-11-24",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305 Д305"
+  },
+  {
+   "id": "l0019",
+   "date": "2026-11-24",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0020",
+   "date": "2026-11-24",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0021",
+   "date": "2026-11-24",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0022",
+   "date": "2026-11-24",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D401",
+   "raw": "STEM Ансар D401"
+  },
+  {
+   "id": "l0023",
+   "date": "2026-11-24",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0024",
+   "date": "2026-11-24",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D305",
+   "raw": "STEM Ансар D305"
+  },
+  {
+   "id": "l0025",
+   "date": "2026-11-25",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0026",
+   "date": "2026-11-25",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0027",
+   "date": "2026-11-25",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0028",
+   "date": "2026-11-25",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0029",
+   "date": "2026-11-25",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Б.",
+   "room": "D202",
+   "raw": "STEM Краузе Б. D202"
+  },
+  {
+   "id": "l0030",
+   "date": "2026-11-25",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D302",
+   "raw": "STEM Краузе Р. D302"
+  },
+  {
+   "id": "l0031",
+   "date": "2026-11-25",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0032",
+   "date": "2026-11-25",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0033",
+   "date": "2026-11-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д302",
+   "raw": "HIS PR Д302"
+  },
+  {
+   "id": "l0034",
+   "date": "2026-11-25",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 BMT26-1 Д207"
+  },
+  {
+   "id": "l0035",
+   "date": "2026-11-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D401",
+   "raw": "STEM Ансар D401"
+  },
+  {
+   "id": "l0036",
+   "date": "2026-11-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Б.",
+   "room": "D202",
+   "raw": "STEM Краузе Б. D202"
+  },
+  {
+   "id": "l0037",
+   "date": "2026-11-26",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0038",
+   "date": "2026-11-26",
+   "slot": 1,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0039",
+   "date": "2026-11-26",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д202"
+  },
+  {
+   "id": "l0040",
+   "date": "2026-11-26",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305 Д305"
+  },
+  {
+   "id": "l0041",
+   "date": "2026-11-26",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0042",
+   "date": "2026-11-26",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D401",
+   "raw": "STEM Жандос D401"
+  },
+  {
+   "id": "l0043",
+   "date": "2026-11-26",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D302",
+   "raw": "STEM Ким Р.Е. D302"
+  },
+  {
+   "id": "l0044",
+   "date": "2026-11-26",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0045",
+   "date": "2026-11-26",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 BMT26-1 Д202"
+  },
+  {
+   "id": "l0046",
+   "date": "2026-11-26",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D302",
+   "raw": "STEM Жандос D302"
+  },
+  {
+   "id": "l0047",
+   "date": "2026-11-26",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0048",
+   "date": "2026-11-26",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D401",
+   "raw": "STEM Краузе Р. D401"
+  },
+  {
+   "id": "l0049",
+   "date": "2026-11-26",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д302",
+   "raw": "EE практика Д302"
+  },
+  {
+   "id": "l0050",
+   "date": "2026-11-26",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0051",
+   "date": "2026-11-26",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D401",
+   "raw": "STEM Ансар D401"
+  },
+  {
+   "id": "l0052",
+   "date": "2026-11-26",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D401",
+   "raw": "STEM Жандос D401"
+  },
+  {
+   "id": "l0053",
+   "date": "2026-11-26",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0054",
+   "date": "2026-11-26",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D207",
+   "raw": "STEM Ансар D207"
+  },
+  {
+   "id": "l0055",
+   "date": "2026-11-26",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D401",
+   "raw": "STEM Жандос D401"
+  },
+  {
+   "id": "l0056",
+   "date": "2026-11-26",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Б.",
+   "room": "D202",
+   "raw": "STEM Краузе Б. D202"
+  },
+  {
+   "id": "l0057",
+   "date": "2026-11-27",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0058",
+   "date": "2026-11-27",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0059",
+   "date": "2026-11-27",
+   "slot": 1,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0060",
+   "date": "2026-11-27",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305 Д305"
+  },
+  {
+   "id": "l0061",
+   "date": "2026-11-27",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0062",
+   "date": "2026-11-27",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0063",
+   "date": "2026-11-27",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0064",
+   "date": "2026-11-27",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0065",
+   "date": "2026-11-27",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Б.",
+   "room": "D302",
+   "raw": "STEM Краузе Б. D302"
+  },
+  {
+   "id": "l0066",
+   "date": "2026-11-27",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D401",
+   "raw": "STEM Краузе Р. D401"
+  },
+  {
+   "id": "l0067",
+   "date": "2026-11-27",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0068",
+   "date": "2026-11-27",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 BMT26-1 Д207"
+  },
+  {
+   "id": "l0069",
+   "date": "2026-11-27",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D401",
+   "raw": "STEM Ансар D401"
+  },
+  {
+   "id": "l0070",
+   "date": "2026-11-27",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Краузе Р.",
+   "room": "D207",
+   "raw": "STEM Краузе Р. D207"
+  },
+  {
+   "id": "l0071",
+   "date": "2026-11-28",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0072",
+   "date": "2026-11-28",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика EIT-26- 3 Д202"
+  },
+  {
+   "id": "l0073",
+   "date": "2026-11-28",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0074",
+   "date": "2026-11-30",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0075",
+   "date": "2026-11-30",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0076",
+   "date": "2026-11-30",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0077",
+   "date": "2026-11-30",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0078",
+   "date": "2026-11-30",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0079",
+   "date": "2026-11-30",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0080",
+   "date": "2026-11-30",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0081",
+   "date": "2026-11-30",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0082",
+   "date": "2026-11-30",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0083",
+   "date": "2026-11-30",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0084",
+   "date": "2026-11-30",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ A2 EIT26-1,2 Д401"
+  },
+  {
+   "id": "l0085",
+   "date": "2026-11-30",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "D207",
+   "raw": "KAZ B1/B2 EIT26-1,2 D207"
+  },
+  {
+   "id": "l0086",
+   "date": "2026-11-30",
+   "slot": 5,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0087",
+   "date": "2026-12-01",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0088",
+   "date": "2026-12-01",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д207"
+  },
+  {
+   "id": "l0089",
+   "date": "2026-12-01",
+   "slot": 1,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D401",
+   "raw": "STEM Жандос D401"
+  },
+  {
+   "id": "l0090",
+   "date": "2026-12-01",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0091",
+   "date": "2026-12-01",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0092",
+   "date": "2026-12-01",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0093",
+   "date": "2026-12-01",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д207",
+   "raw": "STEM Ким Р.Е. Д207"
+  },
+  {
+   "id": "l0094",
+   "date": "2026-12-01",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0095",
+   "date": "2026-12-01",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0096",
+   "date": "2026-12-01",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0097",
+   "date": "2026-12-01",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д207",
+   "raw": "HIS PR Д207"
+  },
+  {
+   "id": "l0098",
+   "date": "2026-12-01",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": null,
+   "raw": "KAZ B1/B2 EIT26-3,4"
+  },
+  {
+   "id": "l0099",
+   "date": "2026-12-01",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0100",
+   "date": "2026-12-01",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0101",
+   "date": "2026-12-01",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д207",
+   "raw": "EE практика Д207"
+  },
+  {
+   "id": "l0102",
+   "date": "2026-12-01",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0103",
+   "date": "2026-12-01",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0104",
+   "date": "2026-12-01",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0105",
+   "date": "2026-12-02",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Lucas",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0106",
+   "date": "2026-12-02",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0107",
+   "date": "2026-12-02",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 BMT26-1 Д202"
+  },
+  {
+   "id": "l0108",
+   "date": "2026-12-02",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0109",
+   "date": "2026-12-02",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д202"
+  },
+  {
+   "id": "l0110",
+   "date": "2026-12-02",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0111",
+   "date": "2026-12-02",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0112",
+   "date": "2026-12-02",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р. Е.",
+   "room": null,
+   "raw": "STEM Ким Р.Е."
+  },
+  {
+   "id": "l0113",
+   "date": "2026-12-02",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д207",
+   "raw": "HIS PR Д207"
+  },
+  {
+   "id": "l0114",
+   "date": "2026-12-02",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1"
+  },
+  {
+   "id": "l0115",
+   "date": "2026-12-02",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д202"
+  },
+  {
+   "id": "l0116",
+   "date": "2026-12-02",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0117",
+   "date": "2026-12-02",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0118",
+   "date": "2026-12-03",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0119",
+   "date": "2026-12-03",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0120",
+   "date": "2026-12-03",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0121",
+   "date": "2026-12-03",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
+  },
+  {
+   "id": "l0122",
+   "date": "2026-12-03",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0123",
+   "date": "2026-12-03",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д207",
+   "raw": "STEM Ким Р.Е. Д207"
+  },
+  {
+   "id": "l0124",
+   "date": "2026-12-03",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0125",
+   "date": "2026-12-03",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д207"
+  },
+  {
+   "id": "l0126",
+   "date": "2026-12-03",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0127",
+   "date": "2026-12-03",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д305",
+   "raw": "STEM Ким Р.Е. Д305"
+  },
+  {
+   "id": "l0128",
+   "date": "2026-12-03",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0129",
+   "date": "2026-12-03",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0130",
+   "date": "2026-12-03",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0131",
+   "date": "2026-12-03",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д302",
+   "raw": "STEM Ансар Д302"
+  },
+  {
+   "id": "l0132",
+   "date": "2026-12-03",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0133",
+   "date": "2026-12-03",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д 305"
+  },
+  {
+   "id": "l0134",
+   "date": "2026-12-03",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д302",
+   "raw": "STEM Ансар Д302"
+  },
+  {
+   "id": "l0135",
+   "date": "2026-12-03",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0136",
+   "date": "2026-12-04",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0137",
+   "date": "2026-12-04",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0138",
+   "date": "2026-12-04",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0139",
+   "date": "2026-12-04",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0140",
+   "date": "2026-12-04",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0141",
+   "date": "2026-12-04",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д302",
+   "raw": "EE практика Д302"
+  },
+  {
+   "id": "l0142",
+   "date": "2026-12-04",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0143",
+   "date": "2026-12-04",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0144",
+   "date": "2026-12-04",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0145",
+   "date": "2026-12-04",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д305",
+   "raw": "STEM Ким Р.Е. Д305"
+  },
+  {
+   "id": "l0146",
+   "date": "2026-12-04",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS L Д202"
+  },
+  {
+   "id": "l0147",
+   "date": "2026-12-04",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0148",
+   "date": "2026-12-04",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 BMT26-1 Д401"
+  },
+  {
+   "id": "l0149",
+   "date": "2026-12-04",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0150",
+   "date": "2026-12-04",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0151",
+   "date": "2026-12-05",
+   "slot": 1,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0152",
+   "date": "2026-12-05",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0153",
+   "date": "2026-12-05",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0154",
+   "date": "2026-12-05",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0155",
+   "date": "2026-12-05",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0156",
+   "date": "2026-12-05",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0377",
+   "date": "2026-12-07",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0160",
+   "date": "2026-12-07",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0161",
+   "date": "2026-12-07",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д207"
+  },
+  {
+   "id": "l0162",
+   "date": "2026-12-07",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 Д401"
+  },
+  {
+   "id": "l0163",
+   "date": "2026-12-07",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0164",
+   "date": "2026-12-07",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0165",
+   "date": "2026-12-07",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д401"
+  },
+  {
+   "id": "l0166",
+   "date": "2026-12-07",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0167",
+   "date": "2026-12-07",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0378",
+   "date": "2026-12-07",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0168",
+   "date": "2026-12-07",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д401",
+   "raw": "HIS PR Д401"
+  },
+  {
+   "id": "l0169",
+   "date": "2026-12-07",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0379",
+   "date": "2026-12-07",
+   "slot": 5,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0380",
+   "date": "2026-12-07",
+   "slot": 5,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0171",
+   "date": "2026-12-08",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0172",
+   "date": "2026-12-08",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д202"
+  },
+  {
+   "id": "l0173",
+   "date": "2026-12-08",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0174",
+   "date": "2026-12-08",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0175",
+   "date": "2026-12-08",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0176",
+   "date": "2026-12-08",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0177",
+   "date": "2026-12-08",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0178",
+   "date": "2026-12-08",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0179",
+   "date": "2026-12-08",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0180",
+   "date": "2026-12-08",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS PR Д305"
+  },
+  {
+   "id": "l0181",
+   "date": "2026-12-08",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0182",
+   "date": "2026-12-08",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 BMT26-1 Д202"
+  },
+  {
+   "id": "l0183",
+   "date": "2026-12-08",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0184",
+   "date": "2026-12-08",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д202",
+   "raw": "STEM Ансар Д202"
+  },
+  {
+   "id": "l0185",
+   "date": "2026-12-08",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0186",
+   "date": "2026-12-09",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0157",
+   "date": "2026-12-09",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0189",
+   "date": "2026-12-09",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0190",
+   "date": "2026-12-09",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0191",
+   "date": "2026-12-09",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д207"
+  },
+  {
+   "id": "l0192",
+   "date": "2026-12-09",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0193",
+   "date": "2026-12-09",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0194",
+   "date": "2026-12-09",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0195",
+   "date": "2026-12-09",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д305",
+   "raw": "STEM Ким Р.Е. Д305"
+  },
+  {
+   "id": "l0196",
+   "date": "2026-12-09",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS L Д202"
+  },
+  {
+   "id": "l0197",
+   "date": "2026-12-09",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0198",
+   "date": "2026-12-09",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 BMT26-1 Д401"
+  },
+  {
+   "id": "l0199",
+   "date": "2026-12-09",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0200",
+   "date": "2026-12-10",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0158",
+   "date": "2026-12-10",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0202",
+   "date": "2026-12-10",
+   "slot": 1,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D302",
+   "raw": "STEM Жандос D302"
+  },
+  {
+   "id": "l0203",
+   "date": "2026-12-10",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0204",
+   "date": "2026-12-10",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д202"
+  },
+  {
+   "id": "l0205",
+   "date": "2026-12-10",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0206",
+   "date": "2026-12-10",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д207",
+   "raw": "STEM Ким Р.Е. Д207"
+  },
+  {
+   "id": "l0207",
+   "date": "2026-12-10",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д202"
+  },
+  {
+   "id": "l0208",
+   "date": "2026-12-10",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д401",
+   "raw": "STEM Жандос Д401"
+  },
+  {
+   "id": "l0209",
+   "date": "2026-12-10",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0159",
+   "date": "2026-12-10",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 BMT26-1 Д202"
+  },
+  {
+   "id": "l0211",
+   "date": "2026-12-10",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0212",
+   "date": "2026-12-10",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д302",
+   "raw": "STEM Жандос Д302"
+  },
+  {
+   "id": "l0213",
+   "date": "2026-12-10",
+   "slot": 5,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0170",
+   "date": "2026-12-10",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0215",
+   "date": "2026-12-10",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0216",
+   "date": "2026-12-11",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0218",
+   "date": "2026-12-11",
+   "slot": 1,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0219",
+   "date": "2026-12-11",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0187",
+   "date": "2026-12-11",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0221",
+   "date": "2026-12-11",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д401",
+   "raw": "STEM Ким Р.Е. Д401"
+  },
+  {
+   "id": "l0222",
+   "date": "2026-12-11",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0223",
+   "date": "2026-12-11",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0224",
+   "date": "2026-12-11",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 BMT26-1 Д207"
+  },
+  {
+   "id": "l0225",
+   "date": "2026-12-11",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0226",
+   "date": "2026-12-11",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS PR Д305"
+  },
+  {
+   "id": "l0227",
+   "date": "2026-12-11",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д202"
+  },
+  {
+   "id": "l0228",
+   "date": "2026-12-11",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0229",
+   "date": "2026-12-11",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0230",
+   "date": "2026-12-11",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0381",
+   "date": "2026-12-12",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0382",
+   "date": "2026-12-12",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0232",
+   "date": "2026-12-12",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0383",
+   "date": "2026-12-12",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0233",
+   "date": "2026-12-12",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0384",
+   "date": "2026-12-12",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0235",
+   "date": "2026-12-12",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0385",
+   "date": "2026-12-14",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0238",
+   "date": "2026-12-14",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0239",
+   "date": "2026-12-14",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0240",
+   "date": "2026-12-14",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0241",
+   "date": "2026-12-14",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0242",
+   "date": "2026-12-14",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0243",
+   "date": "2026-12-14",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0244",
+   "date": "2026-12-14",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д401"
+  },
+  {
+   "id": "l0386",
+   "date": "2026-12-14",
+   "slot": 5,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": "Ержигит",
+   "room": "D302",
+   "raw": "DEU Ержигит D302"
+  },
+  {
+   "id": "l0387",
+   "date": "2026-12-14",
+   "slot": 5,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2",
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "DEU",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": "Лукас",
+   "room": "D205",
+   "raw": "DEU Лукас D205"
+  },
+  {
+   "id": "l0246",
+   "date": "2026-12-15",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0247",
+   "date": "2026-12-15",
+   "slot": 1,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0248",
+   "date": "2026-12-15",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0249",
+   "date": "2026-12-15",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0250",
+   "date": "2026-12-15",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0251",
+   "date": "2026-12-15",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0252",
+   "date": "2026-12-15",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0253",
+   "date": "2026-12-15",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0254",
+   "date": "2026-12-15",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0255",
+   "date": "2026-12-15",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0256",
+   "date": "2026-12-15",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0257",
+   "date": "2026-12-15",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д302",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д302"
+  },
+  {
+   "id": "l0258",
+   "date": "2026-12-15",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0259",
+   "date": "2026-12-15",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д305",
+   "raw": "STEM Жандос Д305"
+  },
+  {
+   "id": "l0260",
+   "date": "2026-12-15",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0261",
+   "date": "2026-12-15",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0262",
+   "date": "2026-12-15",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д305",
+   "raw": "STEM Жандос Д305"
+  },
+  {
+   "id": "l0263",
+   "date": "2026-12-17",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0264",
+   "date": "2026-12-17",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0265",
+   "date": "2026-12-17",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0266",
+   "date": "2026-12-17",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д207",
+   "raw": "STEM Ким Р.Е. Д207"
+  },
+  {
+   "id": "l0267",
+   "date": "2026-12-17",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0268",
+   "date": "2026-12-17",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0269",
+   "date": "2026-12-17",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д305",
+   "raw": "STEM Жандос Д305"
+  },
+  {
+   "id": "l0388",
+   "date": "2026-12-17",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д302",
+   "raw": "STEM Ким Р.Е. Д302"
+  },
+  {
+   "id": "l0271",
+   "date": "2026-12-17",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0272",
+   "date": "2026-12-17",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д401",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д401"
+  },
+  {
+   "id": "l0273",
+   "date": "2026-12-17",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
+  },
+  {
+   "id": "l0274",
+   "date": "2026-12-17",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0275",
+   "date": "2026-12-17",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0276",
+   "date": "2026-12-17",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0277",
+   "date": "2026-12-17",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д202",
+   "raw": "STEM Ансар Д202"
+  },
+  {
+   "id": "l0278",
+   "date": "2026-12-17",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0279",
+   "date": "2026-12-18",
+   "slot": 1,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0280",
+   "date": "2026-12-18",
+   "slot": 1,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D302",
+   "raw": "STEM Жандос D302"
+  },
+  {
+   "id": "l0281",
+   "date": "2026-12-18",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE практика Д305"
+  },
+  {
+   "id": "l0282",
+   "date": "2026-12-18",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0283",
+   "date": "2026-12-18",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 BMT26-1 Д207"
+  },
+  {
+   "id": "l0217",
+   "date": "2026-12-18",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D202",
+   "raw": "STEM Жандос D202"
+  },
+  {
+   "id": "l0285",
+   "date": "2026-12-18",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д401",
+   "raw": "STEM Ким Р.Е. Д401"
+  },
+  {
+   "id": "l0286",
+   "date": "2026-12-18",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0287",
+   "date": "2026-12-18",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0288",
+   "date": "2026-12-18",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д305"
+  },
+  {
+   "id": "l0289",
+   "date": "2026-12-18",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D302",
+   "raw": "STEM Жандос D302"
+  },
+  {
+   "id": "l0290",
+   "date": "2026-12-18",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0291",
+   "date": "2026-12-18",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0292",
+   "date": "2026-12-18",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS PR Д202"
+  },
+  {
+   "id": "l0293",
+   "date": "2026-12-18",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0294",
+   "date": "2026-12-18",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0295",
+   "date": "2026-12-18",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0296",
+   "date": "2026-12-18",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0297",
+   "date": "2026-12-19",
+   "slot": 1,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0298",
+   "date": "2026-12-19",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0299",
+   "date": "2026-12-19",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0300",
+   "date": "2026-12-19",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0301",
+   "date": "2026-12-19",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0302",
+   "date": "2026-12-19",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0303",
+   "date": "2026-12-21",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0304",
+   "date": "2026-12-21",
+   "slot": 1,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0305",
+   "date": "2026-12-21",
+   "slot": 2,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0231",
+   "date": "2026-12-21",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D202",
+   "raw": "STEM Жандос D202"
+  },
+  {
+   "id": "l0307",
+   "date": "2026-12-21",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д401",
+   "raw": "STEM Ким Р.Е. Д401"
+  },
+  {
+   "id": "l0308",
+   "date": "2026-12-21",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0309",
+   "date": "2026-12-21",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д207"
+  },
+  {
+   "id": "l0310",
+   "date": "2026-12-21",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
+  },
+  {
+   "id": "l0311",
+   "date": "2026-12-21",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д401",
+   "raw": "STEM Ким Р.Е. Д401"
+  },
+  {
+   "id": "l0312",
+   "date": "2026-12-21",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0313",
+   "date": "2026-12-21",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "HIS L Д305"
+  },
+  {
+   "id": "l0314",
+   "date": "2026-12-21",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "D401",
+   "raw": "STEM Ансар D401"
+  },
+  {
+   "id": "l0315",
+   "date": "2026-12-21",
+   "slot": 5,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0316",
+   "date": "2026-12-22",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0317",
+   "date": "2026-12-22",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0318",
+   "date": "2026-12-22",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0319",
+   "date": "2026-12-22",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0320",
+   "date": "2026-12-22",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д302",
+   "raw": "STEM Ким Р.Е. Д302"
+  },
+  {
+   "id": "l0321",
+   "date": "2026-12-22",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0322",
+   "date": "2026-12-22",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д302",
+   "raw": "HIS PR Д302"
+  },
+  {
+   "id": "l0323",
+   "date": "2026-12-22",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0324",
+   "date": "2026-12-22",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0325",
+   "date": "2026-12-22",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "HIS",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д401",
+   "raw": "HIS PR Д401"
+  },
+  {
+   "id": "l0326",
+   "date": "2026-12-22",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ A2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0327",
+   "date": "2026-12-22",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0328",
+   "date": "2026-12-22",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д302",
+   "raw": "STEM Ансар Д302"
+  },
+  {
+   "id": "l0329",
+   "date": "2026-12-22",
+   "slot": 4,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D305",
+   "raw": "STEM Жандос D305"
+  },
+  {
+   "id": "l0330",
+   "date": "2026-12-22",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "EE практика Д202"
+  },
+  {
+   "id": "l0331",
+   "date": "2026-12-22",
+   "slot": 5,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0332",
+   "date": "2026-12-22",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0333",
+   "date": "2026-12-22",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д207",
+   "raw": "STEM Жандос Д207"
+  },
+  {
+   "id": "l0334",
+   "date": "2026-12-23",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0335",
+   "date": "2026-12-23",
+   "slot": 1,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0336",
+   "date": "2026-12-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "practice",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д207",
+   "raw": "EE практика Д207"
+  },
+  {
+   "id": "l0337",
+   "date": "2026-12-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ A2 EIT26-3,4 BMT26-1 Д305"
+  },
+  {
+   "id": "l0338",
+   "date": "2026-12-23",
+   "slot": 2,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0339",
+   "date": "2026-12-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "Д202",
+   "raw": "KAZ A2 EIT26-1,2 Д202"
+  },
+  {
+   "id": "l0340",
+   "date": "2026-12-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д207"
+  },
+  {
+   "id": "l0341",
+   "date": "2026-12-23",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0342",
+   "date": "2026-12-23",
+   "slot": 3,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д305",
+   "raw": "STEM Ким Р.Е. Д305"
+  },
+  {
+   "id": "l0343",
+   "date": "2026-12-23",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "HIS",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д202",
+   "raw": "HIS L Д202"
+  },
+  {
+   "id": "l0344",
+   "date": "2026-12-23",
+   "slot": 4,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д207"
+  },
+  {
+   "id": "l0346",
+   "date": "2026-12-23",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д401",
+   "raw": "STEM Ансар Д401"
+  },
+  {
+   "id": "l0347",
+   "date": "2026-12-24",
+   "slot": 1,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0348",
+   "date": "2026-12-24",
+   "slot": 1,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0349",
+   "date": "2026-12-24",
+   "slot": 2,
+   "groups": [
+    "EIT26-3"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0350",
+   "date": "2026-12-24",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0234",
+   "date": "2026-12-24",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D207",
+   "raw": "STEM Ким Р.Е. D207"
+  },
+  {
+   "id": "l0352",
+   "date": "2026-12-24",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0353",
+   "date": "2026-12-24",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0389",
+   "date": "2026-12-24",
+   "slot": 3,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "D302",
+   "raw": "STEM Ким Р.Е. D302"
+  },
+  {
+   "id": "l0355",
+   "date": "2026-12-24",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0356",
+   "date": "2026-12-24",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
+  },
+  {
+   "id": "l0357",
+   "date": "2026-12-24",
+   "slot": 4,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0358",
+   "date": "2026-12-24",
+   "slot": 4,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0359",
+   "date": "2026-12-24",
+   "slot": 5,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0360",
+   "date": "2026-12-24",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д302",
+   "raw": "STEM Ансар Д302"
+  },
+  {
+   "id": "l0361",
+   "date": "2026-12-24",
+   "slot": 5,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "Д202",
+   "raw": "STEM Жандос Д202"
+  },
+  {
+   "id": "l0362",
+   "date": "2026-12-25",
+   "slot": 1,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4",
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lecture",
+   "labGroup": null,
+   "level": null,
+   "teacher": null,
+   "room": "Д305",
+   "raw": "EE лекция Д305"
+  },
+  {
+   "id": "l0363",
+   "date": "2026-12-25",
+   "slot": 1,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0364",
+   "date": "2026-12-25",
+   "slot": 2,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0365",
+   "date": "2026-12-25",
+   "slot": 2,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Жандос",
+   "room": "D302",
+   "raw": "STEM Жандос D302"
+  },
+  {
+   "id": "l0366",
+   "date": "2026-12-25",
+   "slot": 2,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0367",
+   "date": "2026-12-25",
+   "slot": 3,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0236",
+   "date": "2026-12-25",
+   "slot": 3,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 BMT26-1 Д305"
+  },
+  {
+   "id": "l0369",
+   "date": "2026-12-25",
+   "slot": 3,
+   "groups": [
+    "EIT26-3",
+    "EIT26-4"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д207",
+   "raw": "KAZ B1/B2 EIT26-3,4 Д207"
+  },
+  {
+   "id": "l0370",
+   "date": "2026-12-25",
+   "slot": 3,
+   "groups": [
+    "EIT26-1"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ким Р.Е.",
+   "room": "Д202",
+   "raw": "STEM Ким Р.Е. Д202"
+  },
+  {
+   "id": "l0371",
+   "date": "2026-12-25",
+   "slot": 4,
+   "groups": [
+    "BI26-1"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p1",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п1 Б316"
+  },
+  {
+   "id": "l0372",
+   "date": "2026-12-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "A2",
+   "teacher": null,
+   "room": "D202",
+   "raw": "KAZ A2 EIT26-1,2 D202"
+  },
+  {
+   "id": "l0373",
+   "date": "2026-12-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-1",
+    "EIT26-2"
+   ],
+   "subject": "KAZ",
+   "type": "language",
+   "labGroup": null,
+   "level": "B1/B2",
+   "teacher": null,
+   "room": "Д305",
+   "raw": "KAZ B1/B2 EIT26-1,2 Д305"
+  },
+  {
+   "id": "l0374",
+   "date": "2026-12-25",
+   "slot": 4,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  },
+  {
+   "id": "l0375",
+   "date": "2026-12-25",
+   "slot": 5,
+   "groups": [
+    "EIT26-4"
+   ],
+   "subject": "EE",
+   "type": "lab",
+   "labGroup": "p2",
+   "level": null,
+   "teacher": null,
+   "room": "Б316",
+   "raw": "EE лаб п2 Б316"
+  },
+  {
+   "id": "l0376",
+   "date": "2026-12-25",
+   "slot": 5,
+   "groups": [
+    "EIT26-2"
+   ],
+   "subject": "STEM",
+   "type": "class",
+   "labGroup": null,
+   "level": null,
+   "teacher": "Ансар",
+   "room": "Д207",
+   "raw": "STEM Ансар Д207"
+  }
+ ]
+}
