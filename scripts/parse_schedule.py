@@ -233,7 +233,8 @@ old_ids = defaultdict(list)
 for l in (prev["lessons"] if prev else []):
     old_ids[same_key(l)].append(l["id"])
 used = {l["id"] for l in (prev["lessons"] if prev else [])}
-n = 0
+# new ids start after the highest one in use: an id freed earlier may still sit in someone's admin draft
+n = max((int(i[1:]) for i in used if re.fullmatch(r"l\d+", i)), default=0)
 for l in final:
     if old_ids[same_key(l)]:
         l["id"] = old_ids[same_key(l)].pop(0)
