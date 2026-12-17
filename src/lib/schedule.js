@@ -5,7 +5,9 @@ export const APP_TITLE = 'Schedule AIU'
 export const GROUPS = ['EIT26-1', 'EIT26-2', 'EIT26-3', 'EIT26-4', 'BI26-1']
 export const DEFAULT_GROUP = 'EIT26-4'
 
-export const SUBJECTS = ['EE', 'STEM', 'HIS', 'KAZ', 'DEU']
+export const SUBJECTS = ['EE', 'STEM', 'COMB', 'HIS', 'KAZ', 'DEU']
+// small tag next to the subject name when it differs from the code (Combinatorics is part of the STEM block)
+export const SUBJECT_TAG = { COMB: 'STEM' }
 export const isKnownSubject = (s) => SUBJECTS.includes(s)
 export const subjectLabel = (code) => (isKnownSubject(code) ? tr(`subject.${code}`) : code)
 export const subjectName = (l) => l.title || subjectLabel(l.subject) || ''

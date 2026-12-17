@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Schedule AIU",
-  "version": 17,
-  "updatedAt": "2026-12-14T07:46:35Z",
+  "version": 18,
+  "updatedAt": "2026-12-17T09:06:21Z",
   "source": "1 курс-Расписание обновленное.xlsx.pdf",
   "timezone": "Asia/Almaty"
  },
@@ -3873,7 +3873,7 @@
    "groups": [
     "EIT26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4067,7 +4067,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4127,7 +4127,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4174,7 +4174,7 @@
    "groups": [
     "EIT26-2"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4314,7 +4314,7 @@
    "groups": [
     "EIT26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4376,7 +4376,7 @@
    "groups": [
     "BI26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4438,7 +4438,7 @@
    "groups": [
     "EIT26-2"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4513,7 +4513,7 @@
    "groups": [
     "EIT26-4"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4588,7 +4588,7 @@
    "groups": [
     "EIT26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4665,7 +4665,7 @@
    "groups": [
     "EIT26-4"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4817,7 +4817,7 @@
    "groups": [
     "EIT26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4862,7 +4862,7 @@
    "groups": [
     "BI26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4892,7 +4892,7 @@
    "groups": [
     "BI26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4939,7 +4939,7 @@
    "groups": [
     "EIT26-2"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -4985,7 +4985,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5188,7 +5188,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5248,7 +5248,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5588,7 +5588,7 @@
    "groups": [
     "EIT26-3"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5633,7 +5633,7 @@
    "groups": [
     "BI26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5678,7 +5678,7 @@
    "groups": [
     "BI26-1"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,
@@ -5830,7 +5830,7 @@
    "groups": [
     "EIT26-4"
    ],
-   "subject": "STEM",
+   "subject": "COMB",
    "type": "class",
    "labGroup": null,
    "level": null,

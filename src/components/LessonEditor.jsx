@@ -5,7 +5,7 @@ import { useT } from '../lib/i18n'
 import { fmtShortDate, fmtTime } from '../lib/time'
 
 const BLANK = { subject: 'EE', title: '', type: 'lecture', labGroup: null, level: null, teacher: '', room: '' }
-const DEFAULT_TYPE = { EE: 'lecture', HIS: 'lecture', STEM: 'class', KAZ: 'language', DEU: 'language' }
+const DEFAULT_TYPE = { EE: 'lecture', HIS: 'lecture', STEM: 'class', COMB: 'class', KAZ: 'language', DEU: 'language' }
 
 /**
  * mode: 'new' | 'edit' | 'duplicate'; lesson: source lesson (or {date, groups} for new).

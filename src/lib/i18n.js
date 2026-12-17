@@ -46,6 +46,7 @@ const RU = {
 
   'subject.EE': 'Электротехника',
   'subject.STEM': 'STEM',
+  'subject.COMB': 'Комбинаторика',
   'subject.HIS': 'История Казахстана',
   'subject.KAZ': 'Казахский язык',
   'subject.DEU': 'Немецкий язык',
@@ -275,6 +276,7 @@ const EN = {
 
   'subject.EE': 'Electrical Engineering',
   'subject.STEM': 'STEM',
+  'subject.COMB': 'Combinatorics',
   'subject.HIS': 'History of Kazakhstan',
   'subject.KAZ': 'Kazakh',
   'subject.DEU': 'German',

@@ -1,6 +1,6 @@
 import { memo } from 'react'
 import { fmtDur, fmtTime } from '../lib/time'
-import { subjectColor, subjectName } from '../lib/schedule'
+import { SUBJECT_TAG, subjectColor, subjectName } from '../lib/schedule'
 import { useT } from '../lib/i18n'
 import { PersonIcon, UsersIcon } from './icons'
 
@@ -46,7 +46,7 @@ function LessonCard({ lesson: l, status, nowMin, s, e, group, admin, onEdit, onD
             </div>
             <h3 className="mt-1 text-[19px] font-semibold leading-tight tracking-[-0.01em]">
               {subjectName(l)}
-              {l.subject && !l.title && l.subject !== subjectName(l) && <span className="ml-1.5 align-middle text-[12px] font-semibold text-label3">{l.subject}</span>}
+              {l.subject && !l.title && (SUBJECT_TAG[l.subject] ?? l.subject) !== subjectName(l) && <span className="ml-1.5 align-middle text-[12px] font-semibold text-label3">{SUBJECT_TAG[l.subject] ?? l.subject}</span>}
             </h3>
           </div>
           <div className="room tnum" aria-label={t('card.room', l.room || t('card.noRoom'))}>

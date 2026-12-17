@@ -32,6 +32,7 @@
   --tile: #2c2c2e; /* cards inside sheets */
   --c-EE: #7d7aff;
   --c-STEM: #34d399;
+  --c-COMB: #ffd60a;
   --c-HIS: #ffb340;
   --c-KAZ: #40c8e0;
   --c-DEU: #c77dff;
@@ -61,6 +62,7 @@
   --tile: #ffffff;
   --c-EE: #5856d6;
   --c-STEM: #059669;
+  --c-COMB: #b38f00;
   --c-HIS: #d97706;
   --c-KAZ: #0e9fb8;
   --c-DEU: #a54fd8;

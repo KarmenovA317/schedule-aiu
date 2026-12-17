@@ -38,6 +38,10 @@ def norm(t):
     return t.replace("ЕЕ", "EE").replace("А/2", "A/2").replace("В1/В2", "B1/B2").replace("ВМТ", "BMT")
 
 
+def is_yellow(col):
+    return isinstance(col, (list, tuple)) and len(col) == 3 and col[0] > .95 and col[1] > .95 and col[2] < .2
+
+
 def ovl(a0, a1, b0, b1):
     return max(0.0, min(a1, b1) - max(a0, b0))
 
@@ -114,6 +118,11 @@ def page_cells(page):
                 tgt["parts"].append((round(chs[0]["top"] / 4), chs[0]["x0"], txt))
     for c in raw:
         c["t"] = norm(" ".join(p[2] for p in sorted(c["parts"])))
+    # yellow fill marks Combinatorics inside the STEM block (PDF of 11.12.2026)
+    yellow = [r for r in page.rects if r.get("fill") and is_yellow(r.get("non_stroking_color"))]
+    for c in raw:
+        area = (c["x1"] - c["x0"]) * (c["bot"] - c["top"])
+        c["yellow"] = area > 0 and any(ovl(c["x0"], c["x1"], r["x0"], r["x1"]) * ovl(c["top"], c["bot"], r["top"], r["bottom"]) >= 0.5 * area for r in yellow)
     # clipped room digits that landed at the start of the right neighbour: "…Д20" | "2STEM…" -> "…Д202" | "STEM…"
     for c in raw:
         m = re.match(r"^(\d{1,2})(?=[^\d\s])", c["t"])
@@ -179,6 +188,8 @@ for pi, page in enumerate(pdf.pages, start=1):
                 notes.append(f"{d}: ячейка на несколько строк «{t}» → слоты {[h + 1 for h in hit]}")
             for si in hit:
                 les = parse_text(t)
+                if c["yellow"] and les["subject"] == "STEM":
+                    les["subject"] = "COMB"
                 les["room"] = les["room"] or ROOM_FIX.get((d.isoformat(), si + 1, t))
                 if not les["room"]:
                     notes.append(f"{d} {SLOTS[si][0]}: нет аудитории в «{t}»")
